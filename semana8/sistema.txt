@@ -1,0 +1,15 @@
+¿Qué información muestra cada comando?
+
+El comando "uname -a" muestra información general del sistema operativo, como el nombre del sistema, 
+la versión del kernel, la arquitectura del equipo y otros datos relacionados 
+con el entorno donde se está ejecutando.
+
+El comando "whoami" muestra el nombre del usuario que tiene iniciada la sesión en ese momento. 
+En este caso, el usuario es "carit".
+
+¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+
+Conocer esta información permite verificar el sistema operativo que se está utilizando, 
+identificar el usuario con el que se está trabajando y comprobar que se tienen los permisos adecuados. 
+Además, facilita la instalación de programas, la solución de problemas y la administración 
+correcta del servidor.

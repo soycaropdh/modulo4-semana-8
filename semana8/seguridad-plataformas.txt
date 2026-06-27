@@ -1,0 +1,11 @@
+
+1. Utilizar contraseñas seguras y no compartirlas con otras personas.
+
+2. Proteger los datos personales de los usuarios y evitar divulgar información sensible.
+
+3. Usar conexiones seguras para proteger la información que se transmite entre los usuarios y la plataforma.
+
+4. Registrar los accesos y las actividades importantes para facilitar el seguimiento y la detección de incidentes.
+
+5. Asignar permisos según el rol de cada usuario, limitando el acceso únicamente a la información necesaria.
+

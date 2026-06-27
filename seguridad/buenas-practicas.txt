@@ -1,0 +1,6 @@
+
+1. Utilizar contraseñas seguras y cambiarlas periódicamente para proteger el acceso a las cuentas.
+
+2. No compartir credenciales o información personal con personas no autorizadas.
+
+3. Mantener el sistema operativo y las aplicaciones actualizadas para corregir fallos de seguridad y proteger el equipo.
